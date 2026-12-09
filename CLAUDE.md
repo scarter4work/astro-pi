@@ -5,8 +5,9 @@ in nukex5 / EZ-Stretch-BSC). Global PixInsight conventions still live in ~/.clau
 
 **This repo root is the project level for every subproject** (modules/*,
 scripts/ez-stretch, tools/*), even when a session starts in a subfolder. Project memory for
-any of it goes in `~/.claude/memory/projects/projects-astro-pi/` (index: its INDEX.md, grouped
-by subproject) -- never a new per-folder memory directory. No CLAUDE.md below this one.
+any of it lives in the memory graph (read with `recall`, write with the memory-graph MCP's
+`remember`/`supersede`/`retract`/`record_incident`/`add_rule`), tagged by subproject. No memory
+files, no per-folder memory directory. No CLAUDE.md below this one.
 
 ## What ships
 - `modules/nukex/` → `NukeX-pxm` module (ID string `"NukeX"` is STABLE — never rename; existing installs update by ID).
