@@ -39,3 +39,5 @@ compile_commands.json
 # (PCLL 2.0 / CPD, 2026-11-16).
 .mcp.json
 /tools/pcl-query.sh
+tools/pcl_parser/
+tools/pjsr_parser/
